@@ -1,4 +1,4 @@
-import posts from "./POSTS.json";
+import posts from "./POSTS.json" with { type: "json" };
 
 // Print the X post URLs submitted for the make.fun Boost bounty.
 for (const url of posts.posts) {
